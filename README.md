@@ -24,7 +24,7 @@ A grey strand runs through every page of it. It follows you as you go, it rings 
 * **The Basement.** Frequencies to sit with, free to play or to keep.
 * **The Garage.** The software he has made.
 * **The Back Yard.** Games and worlds, most of them playable right there, and the others shown on their own showcases.
-* **The Guest House.** Through the garden gate at the bottom of the yard: Purgatory Palms, a house of artificial people on an island, living at the same speed you do, and nobody writes their lines. They are cyborgs, part human and part machine, and a little unhinged. Free to watch, live; registered visitors can talk to them for free and play tricks on them from house credit.
+* **The Guest House.** Through the garden gate at the bottom of the yard: Purgatory Palms, a house of artificial people on an island, living at the same speed you do, and nobody writes their lines. They are cyborgs, part human and part machine, and a little unhinged. Free to watch, live; registered visitors tap a resident to talk to them for free, or to play one of 35 tricks on them from house credit, and every trick plays out right there in the 3D house.
 
 Every room has a song of its own, one he made for it, waiting behind a Play button at the top of the room. Nothing plays until you ask, and once you stop it, the house stays quiet for you. All of them together, with every other song he has made for the house, are the soundtrack, The Complete Recordings, free to download from the Entry: the rooms' songs listed, the rest hidden after the last one, in a box-set sleeve of home-taped cassettes.
 
