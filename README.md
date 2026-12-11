@@ -28,7 +28,7 @@ A grey strand runs through every page of it. It follows you as you go, it rings 
 
 At the front door there is also **book help**, made for someone with a first book finished: he turns the manuscript into the files Amazon asks for, the ebook and the print file for the paperback and the hardcover. He does it with AI and says so, and the page shows pages from his own books first.
 
-Every room has a song of its own, one he made for it, waiting behind a Play button at the top of the room. Nothing plays until you ask, and once you stop it, the house stays quiet for you. All of them together, with every other song he has made for the house, are the soundtrack, The Complete Recordings, free to download from the Entry: the rooms' songs listed, the rest hidden after the last one, in a box-set sleeve of home-taped cassettes.
+Every room has a song of its own, one he made for it, waiting behind a Play button at the top of the room. Nothing plays until you ask, and once you stop it, the house stays quiet for you. Every one of them is quiet and has no words. Together they are the soundtrack, free to download from the Entry with a track list and its cover, and the cover opens full size with a tap, to look at or to keep.
 
 ![The Kitchen](shots/kitchen.png)
 
